@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beer ML Predictor</title>
+</head>
+<body>
+
+<h2>Predict Alcohol Consumption</h2>
+
+<form method="POST">
+
+    Country:
+    <select name="country">
+        {% for c in countries %}
+        <option value="{{ c }}">{{ c }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    Beer Servings: <input type="number" name="beer"><br><br>
+    Spirit Servings: <input type="number" name="spirit"><br><br>
+    Wine Servings: <input type="number" name="wine"><br><br>
+
+    Continent:
+    <select name="continent">
+        {% for con in continents %}
+        <option value="{{ con }}">{{ con }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+{% if result %}
+<h3>Prediction: {{ result }} litres</h3>
+{% endif %}
+
+</body>
+</html>

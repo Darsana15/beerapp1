@@ -1,0 +1,5 @@
+Model Evaluation Summary
+========================
+
+Random Forest Test R²: 0.8911, RMSE: 1.3531
+XGBoost Test R²: 0.9108, RMSE: 1.2242
